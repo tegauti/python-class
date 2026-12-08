@@ -1,0 +1,23 @@
+student = {
+    "name": "Fortune",
+    "age": 20,
+    "course": "Python"
+}
+student["age"] = 34
+student["city"] = "PH"
+student.pop("course")
+print(student)
+
+for key in student:
+print(key)
+
+print("\n")
+
+for value in student.values():
+    print(value)
+
+print("\n")
+
+for key, value in student.items():
+    print(key, value)
+
